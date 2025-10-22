@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FALCON DESIGN - WIREFRAMES E PROTÓTIPOS DE ALTA FIDELIDADE</title>
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://kit.fontawesome.com/998c60ef77.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="teto" class="tetox">
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="login.php">Login</a></li>
+        <li><a href="cadastro.php">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="wrapper">
+    <main>
+      <section class="module parallax parallax-1">
+        <h1>FALCON DESIGN</h1>
+      </section>
+
+      <section id="sobre" class="sobrec"> 
+        <div class="container">
+          <h2>Sobre Nós</h2>
+          <p>A FALCON DESIGN é uma empresa especializada em prototipação e criação de wireframes de alta fidelidade para produtos digitais. Fundada por profissionais apaixonados por design, tecnologia e inovação, nosso propósito é transformar ideias em experiências digitais intuitivas e impactantes.</p>
+          <p>Nossa missão é facilitar o processo criativo e produtivo das empresas, desenvolvendo protótipos interativos e funcionais que permitam validar rapidamente conceitos, economizar tempo e recursos, e garantir a satisfação dos usuários finais.</p>
+        </div>
+      </section>
+
+      <section class="module parallax parallax-2">
+        <h1>DESIGN THINKING</h1>
+        <h2>E PRÁTICAS ÁGEIS</h2>
+      </section>
+
+      <section id="servicos" class="servicosc">
+        <div class="container">
+          <h2>Serviços</h2>
+
+          <div class="service-item">
+            <h3>Wireframes de Baixa e Média Fidelidade</h3>
+            <p>Estrutura inicial para validar ideias de forma rápida.</p>
+            <p>Entregas ágeis com fluxos simples para testes de conceito.</p>
+          </div>
+
+          <div class="service-item">
+            <h3>Redesign de Produtos Digitais</h3>
+            <p>Atualização visual e funcional de aplicativos ou sites existentes para melhorar a experiência do usuário.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="module parallax parallax-3">
+        <h1>SEMPRE AO SEU SERVIÇO</h1>
+      </section>
+
+      <section id="faq" class="faqc">
+        <div class="container">
+          <h2>Perguntas Frequentes</h2>
+
+          <div class="faq-item">
+            <h3>1. O que é um wireframe e por que ele é importante?</h3>
+            <p>Um wireframe é um esboço simplificado de uma interface, utilizado para definir a estrutura básica de um site ou aplicativo. Ele é importante porque permite visualizar e ajustar o layout, funcionalidades e navegação antes de investir em design e desenvolvimento mais detalhados.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>2. Qual a diferença entre um wireframe e um protótipo de alta fidelidade?</h3>
+            <p>Wireframes são representações básicas, normalmente em escala de cinza, que mostram a disposição de elementos. Protótipos de alta fidelidade são versões detalhadas e interativas que simulam a experiência real do usuário, incluindo cores, fontes, imagens e interações, possibilitando testes mais próximos do produto final.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="module parallax parallax-4">
+        <h1>FALE COM A NOSSA EQUIPE</h1>
+      </section>
+
+      <section id="contato" class="contatoc">
+        <div class="container">
+          <h2>Contato</h2>
+          <form>
+            <input type="text" id="nomeid" placeholder="Seu Nome" required>
+            <input type="email" id="emailid" placeholder="Seu E-mail" required>
+            <input type="text" id="mensagemid" placeholder="Sua Mensagem" required>
+            <input type="submit" class="enviar" onclick="Enviar(); return false;" value="Enviar">
+          </form>
+          <p id="mensagemTexto"></p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 FALCON DESIGN - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    function Enviar() {
+      var nome = document.getElementById("nomeid");
+      var mensagemTexto = document.getElementById("mensagemTexto");
+      if (nome.value != "") {
+          mensagemTexto.innerText = "Obrigado sr(a) " + nome.value + "!\nEntraremos em contato via E-mail.";
+      }
+    }
+
+    window.sr = ScrollReveal({ reset: true });
+    sr.reveal('.sobrec', { rotate: { x:0, y:80, z:0 }, duration: 1500 });
+    sr.reveal('.servicosc', { rotate: { x:0, y:80, z:0 }, duration: 1500 });
+    sr.reveal('.faqc', { rotate: { x:0, y:80, z:0 }, duration: 1500 });
+    sr.reveal('.contatoc', { rotate: { x:0, y:80, z:0 }, duration: 1500 });
+  </script>
+</body>
+</html>
